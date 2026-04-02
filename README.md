@@ -1,2 +1,1 @@
-# cv-engineering
-Computer Vision Engineering
+# Hands on Computer Vision 
